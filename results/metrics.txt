@@ -1,0 +1,5 @@
+efficiency: mean_reward=-46.491, mean_total_matches=189.626, mean_worst_group_wait=6.458
+longest_wait: mean_reward=-41.691, mean_total_matches=183.208, mean_worst_group_wait=2.869
+hard_first: mean_reward=-41.336, mean_total_matches=179.828, mean_worst_group_wait=3.519
+random: mean_reward=-42.269, mean_total_matches=182.572, mean_worst_group_wait=3.101
+dqn_rl: mean_reward=-42.747, mean_total_matches=186.050, mean_worst_group_wait=4.016
